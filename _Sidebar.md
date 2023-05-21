@@ -4,8 +4,11 @@
     - [Adding an API Endpoint](Adding-an-API-Endpoint-in-Apiary-with-Request-and-Response-Example)
 - [How to setup Github Actions to Flutter Application](How-to-setup-Github-Actions-to-Flutter-Application)
 - Libraries
-    - [Introduction of API communication library](Introduction-of-API-communication-library)
-    - [Introduction of DB library](Introduction-of-DB-library)
+    - API
+        - [Introduction of API communication library](Introduction-of-API-communication-library)
+        - [Creating API Request and Response Classes with build_runner and json_serializable](Creating-API-Request-and-Response-Classes-with-build_runner-and-json_serializable)
+    - DB
+        - [Introduction of DB library](Introduction-of-DB-library)
 - [Introduction of Melos for Multi packages](Introduction-of-Melos-for-multi-packages)
 - State Management
     - [Introduction of Provider and Riverpod](Introduction-of-Provider-and-Riverpod)
