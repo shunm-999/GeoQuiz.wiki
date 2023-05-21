@@ -6,6 +6,6 @@
 - Libraries
     - [Introduction of API communication library](Introduction-of-API-communication-library)
     - [Introduction of DB library](Introduction-of-DB-library)
-- [Introduction of Multi packages](Introduction of Melos for multi packages)
+- [Introduction of Melos for Multi packages](Introduction of Melos for Multi packages)
 - State Management
     - [Introduction of Provider and Riverpod](Introduction-of-Provider-and-Riverpod)
